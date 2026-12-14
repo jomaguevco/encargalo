@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/banner.svg" alt="Encárgalo: Marketplace móvil de encargos del extranjero con pago retenido" width="100%">
+</p>
+
 # Encárgalo · MVP
 
 Aplicación móvil que conecta a consumidores peruanos que quieren productos del
@@ -415,3 +419,9 @@ base de datos: cada oferta, cada movimiento de dinero, cada mensaje y cada calif
 crean una fila en `avisos`, con el mismo *trigger* que ya alimentaba la bitácora. El
 transporte push exige un *build* nativo —Expo Go dejó de recibir notificaciones remotas—
 y cuando ese *build* exista no hay que rehacer nada: el mismo `insert` dispara el envío.
+
+---
+
+<p align="center">
+  <sub>Hecho por <a href="https://github.com/jomaguevco">José Mariano Guevara</a> · Chiclayo, Perú</sub>
+</p>
